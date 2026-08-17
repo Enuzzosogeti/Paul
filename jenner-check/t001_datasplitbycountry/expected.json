@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T16:30:00Z",
+  "_captured_run_id": "r_120b10ce57924801ae9cdce5352254da",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote HH_EE_1 (8 rows, 5 columns).",
+    "NOTE: Wrote HM_EE_1 (13 rows, 4 columns).",
+    "NOTE: Wrote temp6 (13 rows, 6 columns).",
+    "NOTE: Exported 13 rows to ./output/EE.txt."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

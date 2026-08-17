@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T16:32:00Z",
+  "_captured_run_id": "r_895cee42efe5470dabb4a1ce7e9000fb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable VARSCOUNTRY = HA08 HA09 MB02 MB03 MB04 ME12",
+    "NOTE: Wrote EE_R2CatVars (8 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

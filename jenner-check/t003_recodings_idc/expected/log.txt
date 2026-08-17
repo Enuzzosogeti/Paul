@@ -1,0 +1,163 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA EE_R2CatVars
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote EE_R2CatVars (18 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=EE_R2CatVars
+
+NOTE: PROC CONTENTS: OUT=test1 created with 2 variables
+NOTE: PROC CONTENTS: data=EE_R2CatVars obs=18 vars=2 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable VARCATVARS = MB03 ME12
+NOTE: PROC SQL statement used.
+NOTE: DATA test2
+
+
+NOTE: Read 18 rows from EE_R2CatVars.
+NOTE: Wrote test2 (18 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EE_Bottom
+
+
+NOTE: Read 3 rows from test2.
+NOTE: Wrote EE_Bottom (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EE_Top
+
+
+NOTE: Read 1 rows from test2.
+NOTE: Wrote EE_Top (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset EE_Frequencies_age1 has 18 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset EE_Frequencies_age_adhoc has 5 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset EE_Frequencies_age5 has 18 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset EE_Frequencies_age10 has 9 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=test2
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: PROC PRINT data=test2
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: PROC SQL 
+
+NOTE: Macro variable NBROBSTEST2 =       18
+NOTE: PROC SQL statement used.
+MSTAT is not defined
+NOTE: DATA test3
+
+
+NOTE: Read 18 rows from test2.
+NOTE: Wrote test3 (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=test3
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: DATA test4
+
+
+NOTE: Read 18 rows from test2.
+NOTE: Wrote test4 (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=test4
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: DATA test5
+
+
+NOTE: Read 18 rows from test2.
+NOTE: Wrote test5 (18 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EE_AfterRecodings
+
+
+NOTE: Read 18 rows from test5.
+NOTE: Wrote EE_AfterRecodings (18 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TEST1 (memtype=DATA).
+NOTE: Deleting TEST2 (memtype=DATA).
+NOTE: Deleting TEST3 (memtype=DATA).
+NOTE: Deleting TEST4 (memtype=DATA).
+NOTE: Deleting TEST5 (memtype=DATA).
+NOTE: 5 dataset(s) deleted.
+NOTE: PROC CONTENTS data=EE_R2CatVars
+
+NOTE: PROC CONTENTS: OUT=test1 created with 2 variables
+NOTE: PROC CONTENTS: data=EE_R2CatVars obs=18 vars=2 (NOPRINT)
+NOTE: DATA test2
+
+
+NOTE: Read 1 rows from test1.
+NOTE: Wrote test2 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=test2
+
+NOTE: PROC CONTENTS: OUT=test3 created with 1 variables
+NOTE: PROC CONTENTS: data=test2 obs=1 vars=1 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable NBROBSTEST3 =        1
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=test2
+
+NOTE: Read 1 rows from test2.
+NOTE: Wrote test4 (1 rows, 1 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA test5
+
+
+NOTE: Read 1 rows from test4.
+NOTE: Wrote test5 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable IDC = ME12                            
+NOTE: PROC SQL statement used.
+The parameter idc is the variable ME12
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TEST1 (memtype=DATA).
+NOTE: Deleting TEST2 (memtype=DATA).
+NOTE: Deleting TEST3 (memtype=DATA).
+NOTE: Deleting TEST4 (memtype=DATA).
+NOTE: Deleting TEST5 (memtype=DATA).
+NOTE: 5 dataset(s) deleted.
+NOTE: PROC PRINT data=EE_Frequencies_age_adhoc
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: PROC PRINT data=EE_Frequencies_age10
+
+NOTE: PROC PRINT completed: 9 observations printed, 2 variables

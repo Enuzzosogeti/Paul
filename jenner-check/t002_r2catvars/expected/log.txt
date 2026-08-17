@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA temp6
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote temp6 (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=temp6
+
+NOTE: PROC CONTENTS: OUT=test1 created with 6 variables
+NOTE: PROC CONTENTS: data=temp6 obs=8 vars=6 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable VARSCOUNTRY = HA08 HA09 MB02 MB03 MB04 ME12
+NOTE: PROC SQL statement used.
+NOTE: DATA test2
+
+
+NOTE: Read 8 rows from temp6.
+NOTE: Wrote test2 (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EE_R2CatVars
+
+
+NOTE: Read 8 rows from test2.
+NOTE: Wrote EE_R2CatVars (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TEST1 (memtype=DATA).
+NOTE: Deleting TEST2 (memtype=DATA).
+NOTE: 2 dataset(s) deleted.
+NOTE: PROC PRINT data=EE_R2CatVars
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables

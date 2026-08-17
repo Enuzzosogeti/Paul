@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T16:40:00Z",
+  "_captured_run_id": "r_21f93ddfbbeb47b686f1c77919a4ea09",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable VARCATVARS = MB03 ME12",
+    "NOTE: Output dataset EE_Frequencies_age_adhoc has 5 observations and 2 variables.",
+    "NOTE: Output dataset EE_Frequencies_age10 has 9 observations and 2 variables.",
+    "NOTE: Macro variable IDC = ME12"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
