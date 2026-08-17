@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_datasplitbycountry",
+  "source_file": "04_DataSplitByCountry.sas",
+  "source_blob_sha": "b710fae265637cef2db1ae8e71d5f850d7acead1",
+  "source_commit": "5d454261fb4259a937545ef9030ceda80d89572f",
+  "notes": "Adapted the country data-merge pipeline (HH/HM merge by household id, individual-weight derivation via the flag_weight logic) plus the %Content_Sort_HH_HM and %Export_vars_HH_HM macros from 02_Macros.sas (blob b0ad2da14467224cff8dcbf438a25397eada6aec). Upstream reads HH_&Country./HM_&Country. from a libname on the author's local disk and writes to a Windows path; this bundle supplies mock HH_EE/HM_EE datasets inline (same COUNTRY/YEAR/HA04/HB05/HA10 shape) and redirects the two PROC EXPORT targets to a relative ./output path. Merge, sort, and weight-derivation logic unchanged."
+}

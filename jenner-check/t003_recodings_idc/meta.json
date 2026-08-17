@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_recodings_idc",
+  "source_file": "02_Macros.sas",
+  "source_blob_sha": "b0ad2da14467224cff8dcbf438a25397eada6aec",
+  "source_commit": "5d454261fb4259a937545ef9030ceda80d89572f",
+  "notes": "The %Recodings and %idc macros, called from 08_Recodings.sas: age top/bottom-coding into three bandings (age_adhoc/age5/age10) with PROC FREQ per banding, plus occupation-coding-variable detection. Upstream reads &Country._R2CatVars from the full pipeline; this bundle supplies a small inline EE_R2CatVars with MB03 (age) values spanning every band and an ME12 occupation code. One correction: the upstream age-banding IF statements write the <= operator with a stray embedded space (\"< =\") in three places, e.g. 'if age1 < = 14'. SAS 9.4 Language Reference: Concepts, 'SAS Operators in Expressions', states 'Do not enter a space between the elements of the operators <=, >=, or ^=' -- real SAS 9.4 does not accept that spacing either (confirmed via sas-expert dispatch), so this is a genuine author typo, not a testability workaround. This bundle uses the contiguous <= operator; no Jenner bug was filed for this construct since Jenner's rejection of the malformed operator is correct behavior."
+}

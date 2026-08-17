@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_r2catvars",
+  "source_file": "02_Macros.sas",
+  "source_blob_sha": "b0ad2da14467224cff8dcbf438a25397eada6aec",
+  "source_commit": "5d454261fb4259a937545ef9030ceda80d89572f",
+  "notes": "The %R2CatVars macro, called from 07_R2CatVars.sas, unchanged. It replaces 'not specified' sentinel survey codes ('9'/'99'/'Z') with 'NA' across a fixed list of HBS variable names, driven by %index checks against the working dataset's column list. Upstream sources the working dataset (temp6) from the full pipeline plus an imported not_specified.csv; this bundle supplies a small inline temp6 with a representative subset of the keyed columns (HA08, HA09, MB02, MB03, MB04, ME12) mixing sentinel and legitimate values."
+}
